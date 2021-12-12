@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2798316372041684"
+     crossorigin="anonymous"></script>
+     
+        <link rel="stylesheet" href="styling.css">
+        <title>Body Mass Index Calculator</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <script>
+            
+            function calculate()
+            {
+                var weight = parseFloat(document.getElementById('weight').value);
+                var height = parseFloat(document.getElementById('height').value);
+                
+                var resultValue = weight/(height*height);
+
+                Math.round(resultValue);
+                
+                document.getElementById('result').value = resultValue;
+            }
+            
+        </script>
+        
+        <h1 disabled>Body Mass Index Calculator</h1>
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-215038472-1">
+        </script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'UA-215038472-1');
+        </script>
+    </head>
+    <body>
+        <input type="text" id="weight" placeholder="Weight (kilogram) - "/><br></br>
+        <input type="text" id="height" placeholder="Height (metre) - "/><br></br>
+        
+        <button onclick="calculate();">Calculate</button>
+
+        <input type="text" id="result" disabled>
+
+        <h2>
+            <br>
+            Result interpretations
+        </h2>
+
+        <h3>
+            18.5 - Underweight <br><br>
+            18.5 to 24.9 - Healthy Weight <br><br>
+            25.0 to 29.9 - Overweight <br><br>
+            30 or higher - Obesity <br>
+        </h3>
+
+        <h2>
+            <br>
+            What is BMI?
+        </h2>
+
+        <h3>
+            BMI is a way to figure out your approximate level of body fat in an easy.
+        </h3>
+
+        <h2>
+            <br>
+            What BMI shows?
+        </h2>
+
+        <h3>
+            Shows a number based on your weight and height that can help you tell if you are at a healthy weight for your height.
+        </h3>
+
+    </body>
+
+    <! -- 
+    below 18.5 = underweight
+    18.5 - 24.9 = normalweight
+    25.0 - 29.9 = overweight
+    30.0 - 34.9 = obesity class 1
+    35.0 - 39.9 = obesity class 2
+    above 40.0 = obesity class 3    
+    -->
+
+    
+
+</html>
